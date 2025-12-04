@@ -1,0 +1,20 @@
+## Build and Visual Studio Artifacts ##
+.vs/
+[Bb]in/
+[Oo]bj/
+/packages/
+*.suo
+*.user
+*.bak
+*.nupkg
+*.trx
+*.DotSettings.user
+
+## Playwright and Test Artifacts ##
+# Playwright local browsers
+/ms-playwright/
+/playwright-browsers/
+/browsers/
+
+# Exclude all generated reports and test results
+/Reports/
